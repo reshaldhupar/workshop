@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinator selector</title>
+    <style>
+        div p{
+            border-color: blueviolet;
+            border: solid;
+
+        }
+        div>p{
+            background-color: aqua;
+        }
+        div+p{
+            background-color:rgb(35, 241, 20);
+        }
+        div~p{
+             background-color: blueviolet;
+        }
+
+    </style>
+</head>
+<body>
+    there are four type of combinator selector.
+    1.desendent( space ) <br>
+    2.child(>) <br>
+    3.adjecent(+) <br>
+    4.general(~)
+ <br>
+    <div>
+        <p> this is para1.</p>
+        <p>this is para2.</p>
+        <selection>
+            <p> this is paragraph 3.</p>
+        </selection>
+    </div>
+    <p>this is pars 4.</p>
+    <p>this is para 5.</p>
+</body>
+</html>

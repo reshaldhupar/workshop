@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abe's Book Store - Starry Cart</title>
+  <style>
+    body {      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom, #fefefe, #e6f0ff);
+      background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+      color: #2c2c2c; margin: 0;   padding: 0;    }
+    header {      background: linear-gradient(to right, #a18cd1, #fbc2eb);
+      color: #fff;      text-align: center;      padding: 30px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);    }
+    header h1 {      margin: 0;      font-size: 2.5em;      text-shadow: 1px 1px 3px #555;    }
+    .cart {      max-width: 900px;      margin: 40px auto;      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.9);      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(173, 216, 230, 0.4);    }
+    .cart-item {      display: flex;      align-items: center;      margin-bottom: 25px;      border-bottom: 1px dashed #ccc;      padding-bottom: 15px;    }
+    .cart-item img {      width: 100px;      margin-right: 20px;      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);    }
+    .item-details {      flex: 1;    }    .item-details h3 {      margin: 0 0 10px;
+      color: #4b0082;    }    .item-details p {      margin: 5px 0;    }
+    .quantity {      width: 50px;      padding: 5px;      border: 1px solid #ccc;      border-radius: 4px;
+    }    .total {      text-align: right;      font-size: 1.3em;      margin-top: 20px;      font-weight: bold;
+      color: #333;    }    .checkout-btn {      display: block;      margin: 30px auto 0;
+      padding: 12px 30px;      background: linear-gradient(to right, #89f7fe, #66a6ff);
+      color: #fff;      border: none;      border-radius: 6px;      font-size: 1.1em;
+      cursor: pointer;      box-shadow: 0 4px 10px rgba(0,0,0,0.2);    }
+    .checkout-btn:hover {      background: linear-gradient(to right, #66a6ff, #89f7fe);    }
+  </style></head><body>  <header>    <h1>🌠 Abes Book Store Cart</h1>
+  </header>  <div class="cart">    <div class="cart-item">      <img src="https://m.media-amazon.com/images/I/81YOuOGFCJL._AC_UF1000,1000_QL80_.jpg" alt="Harry Potter and the Sorcerer's Stone">      <div class="item-details">        <h3>Harry Potter and the Sorcerer's Stone</h3>        <p>Author: J.K. Rowling</p>        <p>Price: ₹499</p>        <label>Qty: <input type="number" class="quantity" value="1" min="1"></label>      </div>    </div>    <div class="cart-item">      <img src="https://m.media-amazon.com/images/I/81a4kCNuH+L._AC_UF1000,1000_QL80_.jpg" alt="Harry Potter and the Chamber of Secrets">      <div class="item-details">        <h3>Harry Potter and the Chamber of Secrets</h3>        <p>Author: J.K. Rowling</p>        <p>Price: ₹549</p>
+        <label>Qty: <input type="number" class="quantity" value="1" min="1"></label>
+      </div>    </div>    <div class="total">      Total: ₹1,048    </div>
+    <button class="checkout-btn">Proceed to Checkout</button>
+
+  </div>
+
+</body>
+</html>

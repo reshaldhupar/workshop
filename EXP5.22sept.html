@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration form</title>
+  </head>
+  <body style="background-color: aqua">
+    <center> <h1>Registration Form</h1></center>
+    <fieldset>
+      <form action="post">
+        <label for="name"><b>Name</b></label
+        ><br />
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder=" Enter Your Name"
+        />
+        <br />
+        <br />
+        <label for="fname"><b>Father's Name</b></label
+        ><br />
+        <input
+          type="text"
+          name="fname"
+          id="fname"
+          placeholder=" Enter Your Father's Name"
+        />
+        <br /><br />
+        <label for="date"><b>DOB</b></label
+        ><br />
+        <input type="date" name="date" id="date" /> <br /><br />
+
+        <b>Gender</b> <br />
+        <input type="radio" id="male" name="gender" />
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" />
+        <label for="female">Female</label> <br /><br />
+
+        <b>Branch</b> <br />
+        <input type="radio" name="branch" id="cs" />
+        <label for="cs">CS</label>
+        <input type="radio" name="branch" id="cse" />
+        <label for="cse">CSE DS</label>
+        <input type="radio" name="branch" id="aiml" />
+        <label for="aiml">AIML</label> <br /><br />
+
+        <b>Hobbies</b> <br />
+        <input type="checkbox" name="hobbies" id="sing" />
+        <label for="sing">Singing</label> <br />
+        <input type="checkbox" name="hobbies" id="dance" />
+        <label for="dance">Dancing</label> <br />
+        <input type="checkbox" name="hobbies" id="art" />
+        <label for="art">Art and Craft</label> <br />
+        <input type="checkbox" name="hobbies" id="other" />
+        <label for="other">Other</label> <br />
+        <br />
+
+        <b>Contact Number</b> <br />
+        <input
+          type="tel"
+          name="contact"
+          id="ct"
+          placeholder="Enter your contact number"
+          maxlength="10"
+        />
+        <br /><br />
+
+        <b>Email Id</b> <br />
+        <input
+          type="email"
+          name="mail"
+          id="mail"
+          placeholder="Enter your email id"
+        />
+        <br /><br />
+
+        <center><input type="button" value="Register" /></center>
+      </form>
+    </fieldset>
+  </body>
+</html>

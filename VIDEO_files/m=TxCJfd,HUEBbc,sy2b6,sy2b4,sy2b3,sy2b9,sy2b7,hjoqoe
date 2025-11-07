@@ -1,0 +1,35 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.t("TxCJfd");
+_.Tr=class{constructor(a,b,c){this.name=a;this.oa=b;this.Aa=c}getName(){return this.name}};
+_.v();
+}catch(e){_._DumpException(e)}
+try{
+_.t("HUEBbc");
+_.udp=function(a){if((new URLSearchParams(_.yv(a.Ec))).get("gsc")!=="2")return!1;try{return a.window.get().self!==a.window.get().top}catch(b){return!0}};_.vdp=class extends _.Ko{static Sa(){return{service:{window:_.Lo,Ec:_.Av}}}constructor(a){super();this.window=a.service.window;this.Ec=a.service.Ec}};_.We(_.P$a,_.vdp);
+_.v();
+}catch(e){_._DumpException(e)}
+try{
+_.FLe=[1,2,3,4,5,6,7,8];
+}catch(e){_._DumpException(e)}
+try{
+_.ELe=class extends _.m{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+var ILe;_.GLe=[0,_.E,_.dPc,_.Ok,_.H,1,_.H];_.HLe=[0,_.FLe,_.Nk,[0,_.E,-2,_.Ok],_.Nk,[0,_.E,-2],_.Nk,[0,_.E,-2,[0,_.H,_.C]],_.Nk,[0,_.E,-1],_.Nk,[0,_.E,-1],_.Nk,[0,_.E],_.Nk,[0,_.E,-1,[0,_.E,-5,_.C,_.D,-1,_.C],_.H],_.Nk,[0,_.E,-4]];_.JLe=function(){var a=new ILe;return _.Sg(a,1,!0)};ILe=class extends _.m{constructor(a){super(a)}};_.KLe=[3,4];_.LLe=class extends _.m{constructor(a){super(a)}Ba(){return _.B(this,1)}Ca(){return _.Sj(this,1)}getConfiguration(){return _.n(this,ILe,3)}setConfiguration(a){return _.Eb(this,ILe,3,a)}};_.LLe.prototype.Aa=_.Mb([0,_.E,_.F,[0,_.E,-2,[0,_.KLe,_.H,1,_.Nk,[0,_.Ok,_.GLe],_.Nk,[0,_.E,-1]],_.H],[0,_.D,-2],[0,_.E,-1,_.H,_.D,5,_.HLe,_.E]]);
+}catch(e){_._DumpException(e)}
+try{
+_.gf(_.R0a);
+}catch(e){_._DumpException(e)}
+try{
+_.MLe=class extends _.m{constructor(a){super(a)}};_.NLe=class extends _.m{constructor(a){super(a)}Aa(a){_.zh(this,2,_.ELe,a)}Ca(){return _.n(this,_.MLe,8)}Ba(a){_.Eb(this,_.MLe,8,a)}};
+}catch(e){_._DumpException(e)}
+try{
+_.t("hjoqoe");
+var YiC=class extends _.m{constructor(a){super(a)}};var ZiC=class extends _.m{constructor(a){super(a)}},$iC=[1];var ajC=_.Kb([0,$iC,_.Nk,[0,_.Xk]]);var bjC=class extends _.m{constructor(a){super(a)}};var cjC=class extends _.m{constructor(a){super(a)}};var djC=class extends _.m{constructor(a){super(a)}xe(){return _.n(this,cjC,1)}bF(){return _.ci(this,cjC,1)}};var ejC=[1,2];var fjC=_.Jb(class extends _.m{constructor(a){super(a)}},[0,ejC,_.Nk,[0,_.Xk],_.Nk,[0,[0,_.E,_.F,[0,_.E,_.dPc,1,_.H],_.H]]]);var gjC=[0],hjC=function(a,b){return _.y(function*(){a.Ca.has("AiModeInput")||a.Ca.set("AiModeInput",[]);a.Ca.get("AiModeInput").push(b);return()=>_.y(function*(){if(a.Ca.has("AiModeInput")){const c=a.Ca.get("AiModeInput"),d=c.indexOf(b);d>=0&&c.splice(d,1);c.length===0&&a.Ca.delete("AiModeInput")}})})};
+_.We(_.Q$a,class extends _.Ko{static Sa(){return{service:{window:_.Lo,p$a:_.vdp}}}constructor(a){super();this.Ca=new Map;this.window=a.service.window;this.p$a=a.service.p$a;this.window.get().addEventListener("message",b=>{if(b.origin==="chrome-untrusted://lens")switch(b=fjC(b.data),_.ri(b,ejC)){case 1:b=_.Ig(b,bjC,1,ejC);_.Wi(b,1,_.jg());b=this.sendMessage;var c=new ZiC;var d=new YiC;d=_.sBa(d,1,gjC);c=_.xi(c,1,$iC,d);b.call(this,c);break;case 2:if(!_.Ig(b,djC,2,ejC).bF())throw Error("WC");this.handleEvent("AiModeInput",
+_.Ig(b,djC,2,ejC).xe(),_.NLe)}},!1)}isAvailable(){return _.udp(this.p$a)}Ta(a){return hjC(this,a)}Da(){return!1}Ea(){return!1}oa(){return!1}Na(){return!1}Aa(){return!1}Ka(){return Promise.resolve(void 0)}Ba(){return Promise.resolve(void 0)}Ja(){return Promise.resolve(void 0)}handleEvent(a,b,c){if(this.Ca.has(a)){b=_.Qb(c,b.serialize());a=[...this.Ca.get(a)];for(const d of a)d(b)}}sendMessage(a){a=ajC(a);this.window.get().parent.postMessage(a,"chrome-untrusted://lens")}});
+_.v();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.

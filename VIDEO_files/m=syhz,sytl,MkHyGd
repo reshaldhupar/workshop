@@ -1,0 +1,19 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.gf(_.rr);
+}catch(e){_._DumpException(e)}
+try{
+var cPb=[1,2],ePb=function(a,b,c){a.Ea===0&&(b?a.Na=_.pe(a.Ca.get().document.body,"mousedown",d=>{dPb(a,d)},!0):(_.ZGa&&(a.Pa=_.pe(a.Ca.get().document.body,"touchstart",d=>{dPb(a,d)&&!c&&(d.stopPropagation(),d.preventDefault())},{capture:!0,passive:!1})),a.Ja=_.pe(a.Ca.get().document.body,"click",d=>{dPb(a,d)},!0)));a.Ea++},iPb=function(a){a.hb||(a.hb=a.Ba.getEventTarget().listen("FWkcec",b=>{if(a.oa){var c=a.Ba.getState();if(c)if(Number(c.id)===Number(a.oa.historyId))a.oa.EAb();else for(const d of a.Aa.values())d.eventTypes.has(4)&&
+fPb(a,d,4,void 0,b)}else if(b=gPb(a))if(c=a.Va.get(b))a.Va.delete(b),hPb(a,c)}))},jPb=function(a,b,c,d){a.oa&&!a.oa.listener&&(a.oa.listener=b);var e=a.Ba.getState().id;a.oa&&a.oa.listener.element===b.element&&a.oa.historyId===e||a.Da!==0||(e=a.Ba.getState(),d=Object.assign({},e?e.userData:void 0,{idd:d}),a.Ba.pushAsync(void 0,d).then(f=>{a.oa={historyId:f,EAb:c,listener:b}}))},kPb=function(a,b,c=!0){a.Aa.delete(_.je(b.element))&&(b.eventTypes.has(1)&&(a.Ea--,a.Ea===0&&(a.Na?(_.xn(a.Na),a.Na=null):
+(a.Pa&&(_.xn(a.Pa),a.Pa=null),a.Ja&&(_.xn(a.Ja),a.Ja=null)))),b.eventTypes.has(2)&&(a.Ma--,a.Ma===0&&(_.xn(a.Ua),a.Ua=null)),b.eventTypes.has(3)&&(a.Ka--,a.Ka===0&&(_.xn(a.Ta),a.Ta=null)),b.eventTypes.has(4)&&(a.Da--,a.Da===0&&c&&a.Ba.pop(a.oa.historyId)))},fPb=function(a,b,c,d,e){let f;try{f=b.onDismiss(c,d,e)}catch(g){_.da(g)}d=f===!1;d||(c=b.eventTypes.has(4)&&c!==4,kPb(a,b,c));return!d},dPb=function(a,b){const c=b.target;for(const d of[...a.Aa.values()].reverse())if(d.eventTypes.has(1)){if(!_.Uf(d.element,
+c)&&fPb(a,d,1,c,b))return!0;break}return!1},gPb=function(a){return(a=a.Ba.getState())&&(a=a.userData)&&a.idd?a.idd:null},hPb=function(a,b){a.oa={historyId:a.Ba.getState().id,EAb:b,listener:null};b()},lPb=class extends _.Ko{static Sa(){return{service:{window:_.Lo,history:_.Mu}}}constructor(a){super();this.Ca=a.service.window;this.Ba=a.service.history;this.Aa=new Map;this.Ea=0;this.Na=this.Pa=this.Ja=null;this.Ma=0;this.Ua=null;this.Ka=0;this.Ta=null;this.Da=0;this.oa=this.hb=null;this.Va=new Map}listen(a,
+b,c=cPb,d=!1,e=!1,f=!1,g,h){const k=_.je(a);c=new Set(c);if(e)this.unlisten(a);else if(this.Aa.has(k))throw Error("$e");this.Aa.set(k,{element:a,onDismiss:b,eventTypes:c});c.has(1)&&ePb(this,d,f);c.has(2)&&(this.Ma===0&&(this.Ua=_.pe(this.Ca.get().document.body,"keydown",l=>{if(l.keyCode===27){for(const p of this.Aa.values())p.eventTypes.has(2)&&fPb(this,p,2,void 0,l);l.stopPropagation();l.preventDefault()}return f},!0)),this.Ma++);c.has(3)&&(this.Ka===0&&(this.Ta=_.pe(this.Ca.get().document.body,
+"focus",l=>{const p=l.target;for(const q of this.Aa.values())!q.eventTypes.has(3)||_.kf(p)&&p.nodeType>0&&_.Uf(q.element,p)||fPb(this,q,3,p,l);return f},!0)),this.Ka++);c.has(4)&&(iPb(this),a=this.Aa.get(k),jPb(this,a,g,h),this.Da++)}unlisten(a){(a=this.Aa.get(_.je(a)))&&kPb(this,a)}dismiss(a){(a=this.Aa.get(_.je(a)))&&fPb(this,a,0)}hasListener(a){return this.Aa.has(_.je(a))}Xa(a,b){iPb(this);gPb(this)===b?hPb(this,a):this.Va.set(b,a)}};_.We(_.SXa,lPb);
+}catch(e){_._DumpException(e)}
+try{
+_.t("MkHyGd");
+
+_.v();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
